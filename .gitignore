@@ -3,9 +3,6 @@ data/
 *.csv
 *.parquet
 
-# Outputs
-output/
-
 # Virtual environments & Python caches
 .venv/
 venv/
@@ -19,3 +16,6 @@ __pycache__/
 # OS artifacts
 .DS_Store
 Thumbs.db
+
+#project
+semester_project.md

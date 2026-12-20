@@ -1,0 +1,52 @@
+CHICAGO CRIME ANALYSIS
+========================================
+
+Total recorded crimes: 8,422,096
+Arrest rate: 25.23%
+
+Top 10 Crime Types
+----------------------------------------
+THEFT                  1787724
+BATTERY                1534656
+CRIMINAL DAMAGE         957771
+NARCOTICS               763699
+ASSAULT                 564237
+OTHER OFFENSE           525120
+BURGLARY                445335
+MOTOR VEHICLE THEFT     430562
+DECEPTIVE PRACTICE      387815
+ROBBERY                 314530
+
+Crimes per Year
+----------------------------------------
+2001    485954
+2002    486830
+2003    475996
+2004    469439
+2005    453785
+2006    448198
+2007    437105
+2008    427211
+2009    392860
+2010    370557
+2011    352040
+2012    336367
+2013    307603
+2014    275869
+2015    264869
+2016    269932
+2017    269266
+2018    269108
+2019    261658
+2020    212646
+2021    209591
+2022    239919
+2023    263137
+2024    258734
+2025    183422
+
+Execution Times
+----------------------------------------
+Loading: 13.32 seconds
+Cleaning and analytics: 36.13 seconds
+Plotting: 0.97 seconds
