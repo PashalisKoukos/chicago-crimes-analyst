@@ -1,0 +1,21 @@
+# Dataset (1.85 GB)
+data/
+*.csv
+*.parquet
+
+# Outputs
+output/
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE & Editor settings
+.idea/
+.vscode/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
